@@ -1,0 +1,7 @@
+
+streamlit>=1.29
+opencv-python
+pillow
+numpy
+matplotlib
+pandas
